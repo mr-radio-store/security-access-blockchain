@@ -1,0 +1,2 @@
+g++ security_access_blockchain.cpp -o security_access_blockchain -lssl -lcrypto `pkg-config --cflags --libs opencv4`
+
